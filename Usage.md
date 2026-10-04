@@ -1,0 +1,34 @@
+# <img src="https://cdn.modrinth.com/data/cached_images/d982cde41463b81d29fdff97c71eb20de11fe38a.png" width="32" alt="Pixel lever icon"> Usage
+
+Solid Self works without any setup. This page covers the optional toggle key and the config file.
+
+## Toggle key
+
+1. Open *Options › Controls › Key Binds*.
+2. Scroll down to the **Solid Self** category.
+3. Bind **Toggle Solid Self** to a key you like.
+
+Pressing the key shows "Solid Self: enabled" or "Solid Self: disabled" above the hotbar. The change applies immediately, without a restart or shader reload.
+
+> [!NOTE]
+> The key is unbound by default, so it never collides with your other controls.
+
+## Config file
+
+The on/off state is stored in `config/solidself.properties`:
+
+```properties
+enabled=true
+```
+
+You don't need to edit it by hand. If you do, close the game first, because toggling in game overwrites the file.
+
+## Languages
+
+English and German, following your game language.
+
+<br>
+
+| | |
+|:---|---:|
+| [‹ Installation](Installation) | [How it works ›](How-it-works) |
