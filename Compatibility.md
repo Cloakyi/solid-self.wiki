@@ -29,6 +29,7 @@ The underlying problem affects shader packs in general, so Solid Self should hel
 
 | Solid Self | Minecraft |
 |---|---|
+| 1.2.0 | 26.2 |
 | 1.1.0 | 26.2 |
 
 <br>

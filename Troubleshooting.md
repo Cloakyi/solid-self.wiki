@@ -9,6 +9,10 @@ Common problems and how to solve them.
 3. Check that a shader pack is active and its outline option, if it has one, is turned on.
 4. Test with only Fabric API, Iris, Sodium and Solid Self. If it works then, another mod changes how players are drawn. Please open a [compatibility report](https://github.com/Cloakyi/solid-self/issues/new?template=compatibility_report.yml).
 
+## Player heads still look see-through
+
+Player heads are covered since Solid Self 1.2.0. Update the mod and make sure it's enabled with your toggle key.
+
 ## My player is completely invisible
 
 Check whether you have the **Invisibility** effect. Vanilla then hides the hand and shows you only as a ghost, and with shaders the ghost can vanish entirely. Solid Self doesn't touch this. Drink milk or wait until the effect ends.

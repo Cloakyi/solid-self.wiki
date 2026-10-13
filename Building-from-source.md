@@ -22,7 +22,8 @@ On Windows use `gradlew.bat build`. The jar is written to `build/libs/solidself-
 | Path | Content |
 |---|---|
 | `src/main/java/dev/cloakiy/solidself/SolidSelf.java` | Entrypoint, toggle key and config file |
-| `src/main/java/dev/cloakiy/solidself/mixin/LivingEntityRendererMixin.java` | The fix |
+| `src/main/java/dev/cloakiy/solidself/mixin/LivingEntityRendererMixin.java` | Fix for players |
+| `src/main/java/dev/cloakiy/solidself/mixin/PlayerSkinRenderInfoMixin.java` | Fix for player heads |
 | `src/main/resources/fabric.mod.json` | Mod metadata |
 | `src/main/resources/assets/solidself/lang/` | Translations |
 | `gradle.properties` | Minecraft, Loader, Fabric API and mod versions |

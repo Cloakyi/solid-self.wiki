@@ -33,13 +33,19 @@ if (cir.getReturnValue() == RenderTypes.entityTranslucent(texture)) {
 
 The player is now drawn in stage 1 and every shader effect picks it up. Source: [`LivingEntityRendererMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/LivingEntityRendererMixin.java)
 
+## Player heads
+
+Player heads use the player's skin and are drawn with the translucent render type as well, through `PlayerSkinRenderCache.RenderInfo#renderType`. That covers placed heads, heads in item frames, heads in your hand and heads worn by players, mobs or armor stands. A second mixin replaces that type with `RenderTypes.entityCutoutZOffset`, the same type vanilla uses for every other mob head.
+
+Source: [`PlayerSkinRenderInfoMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/PlayerSkinRenderInfoMixin.java)
+
 ## What stays untouched
 
 | | |
 |---|---|
 | Invisibility and spectators | The vanilla ghost look uses a different render type |
 | First-person hand | Drawn by a separate method |
-| Other entities | Only player renderers are affected |
+| Other entities | Only players and player heads are affected |
 | Other mods | If a mod already changed the player's render type, Solid Self leaves it alone |
 
 > [!NOTE]
