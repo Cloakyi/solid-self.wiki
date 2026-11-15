@@ -6,7 +6,7 @@ Everything you need to get Solid Self running.
 
 | | |
 |---|---|
-| Minecraft | 26.2 |
+| Minecraft | 26.2 or 26.3 |
 | Mod loader | [Fabric Loader](https://fabricmc.net/use/) 0.19.0 or newer |
 | Dependency | [Fabric API](https://modrinth.com/mod/fabric-api) |
 | Java | 25, included with the official launcher |
@@ -16,7 +16,7 @@ Solid Self only changes something while a shader pack is active, so you will usu
 
 ## Steps
 
-1. Install Fabric Loader for Minecraft 26.2.
+1. Install Fabric Loader for Minecraft 26.2 or 26.3.
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and Solid Self from [Modrinth](https://modrinth.com/mod/solid-self) or the [releases](https://github.com/Cloakyi/solid-self/releases).
 3. Put both jar files into the `mods` folder of your instance.
 4. Start the game. Solid Self is active right away.
