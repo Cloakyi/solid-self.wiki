@@ -47,7 +47,7 @@ Hopefully not. Once Iris fixes the problem itself, you can remove Solid Self.
 <details>
 <summary><b>Can I use it in my modpack?</b></summary>
 <br>
-Yes. Since version 1.3.0 Solid Self is released under the <a href="https://github.com/Cloakyi/solid-self/blob/main/LICENSE">Solid Self License</a>. Free modpacks only need to keep the notices and link the <a href="https://github.com/Cloakyi/solid-self">repository</a>. Paid modpacks or other commercial use need an email to info@cloaki.de first. Details: <a href="https://github.com/Cloakyi/solid-self/blob/main/FORKING.md">Forks and reuse</a>. Versions up to 1.2.1 stay under the MIT License.
+Yes. Solid Self is released under the <a href="https://github.com/Cloakyi/solid-self/blob/main/LICENSE">Cloaki License</a>. A modpack on Modrinth or CurseForge that loads Solid Self from the platform is fine; keep the link to the <a href="https://github.com/Cloakyi/solid-self">repository</a>. Paid modpacks, and modpacks by someone with a donation link or creator rewards, count as commercial use and need an email to info@cloaki.de first. Details: <a href="https://github.com/Cloakyi/solid-self/blob/main/FORKING.md">Forks and reuse</a>. Older versions keep their license: up to 1.2.1 MIT, 1.3.0 to 1.4.0 Solid Self License.
 </details>
 
 <br>
