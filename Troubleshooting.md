@@ -19,7 +19,7 @@ Check whether you have the **Invisibility** effect. Vanilla then hides the hand 
 
 ## The game crashes or the mod doesn't load
 
-- Use Minecraft 26.1 to 26.4 with Fabric Loader 0.20.0 or newer, and the Solid Self file made for your Minecraft version.
+- Use Minecraft 26.1 to 26.3 with Fabric Loader 0.20.0 or newer, and the Solid Self file made for your Minecraft version.
 - Install Fabric API.
 - Look for lines with `solidself` in `logs/latest.log` and attach the file to a [bug report](https://github.com/Cloakyi/solid-self/issues/new?template=bug_report.yml).
 
