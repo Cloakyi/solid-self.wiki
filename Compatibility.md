@@ -22,13 +22,15 @@ The underlying problem affects shader packs in general, so Solid Self should hel
 
 ## Limitations
 
-- Partly transparent skin pixels are shown fully visible or fully invisible ([details](How-it-works#what-stays-untouched)).
+- Partly transparent skin pixels on player heads are shown fully visible or fully invisible ([details](How-it-works#semi-transparent-skin-pixels)).
 - Mods that set their own render type for players take priority over Solid Self.
+- Minecraft 1.21.11 and older don't need Solid Self: the problem started with 26.1.
 
 ## Minecraft versions
 
 | Solid Self | Minecraft |
 |---|---|
+| 1.3.0 | 26.1 to 26.1.2, 26.2, 26.3, 26.4 (one file each) |
 | 1.2.1 | 26.2, 26.3 |
 | 1.2.0 | 26.2 |
 | 1.1.0 | 26.2 |

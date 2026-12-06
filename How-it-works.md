@@ -23,7 +23,7 @@ Upstream report: [Iris #3105](https://github.com/IrisShaders/Iris/issues/3105).
 
 ## The fix
 
-A single [mixin](https://wiki.fabricmc.net/tutorial:mixin_introduction) hooks into `LivingEntityRenderer#getRenderType`. For player renderers it replaces the vanilla translucent type with the cutout type that most mobs use:
+A [mixin](https://wiki.fabricmc.net/tutorial:mixin_introduction) hooks into `LivingEntityRenderer#getRenderType`. For entities drawn with the player model or the piglin model it replaces the vanilla translucent type with the cutout type that most mobs use:
 
 ```java
 if (cir.getReturnValue() == RenderTypes.entityTranslucent(texture)) {
@@ -31,7 +31,7 @@ if (cir.getReturnValue() == RenderTypes.entityTranslucent(texture)) {
 }
 ```
 
-The player is now drawn in stage 1 and every shader effect picks it up. Source: [`LivingEntityRendererMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/LivingEntityRendererMixin.java)
+The player is now drawn in stage 1 and every shader effect picks it up. The check looks at the model, so mannequins, piglins, piglin brutes, zombified piglins and NPC mods that use the player model are covered too. Source: [`LivingEntityRendererMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/LivingEntityRendererMixin.java)
 
 ## Player heads
 
@@ -39,17 +39,26 @@ Player heads use the player's skin and are drawn with the translucent render typ
 
 Source: [`PlayerSkinRenderInfoMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/PlayerSkinRenderInfoMixin.java)
 
+## Semi-transparent skin pixels
+
+Cutout rendering only knows visible and invisible. To keep partly transparent skin pixels, Solid Self checks each skin once when it is downloaded. If it has such pixels, it is split into two masks:
+
+- the **solid mask** with every fully opaque pixel, drawn in stage 1 with the other solid entities
+- the **glass mask** with only the semi-transparent pixels, drawn in stage 3 as translucent
+
+The solid mask fills the depth buffer first, so glass pixels behind the body are hidden and nothing shines through solid pixels. Skins without semi-transparent pixels keep the single cutout pass. You can turn this off in the settings.
+
 ## What stays untouched
 
 | | |
 |---|---|
 | Invisibility and spectators | The vanilla ghost look uses a different render type |
 | First-person hand | Drawn by a separate method |
-| Other entities | Only players and player heads are affected |
+| See-through mobs | Allays, vexes, slimes, breezes and other mobs that are meant to be see-through stay vanilla |
 | Other mods | If a mod already changed the player's render type, Solid Self leaves it alone |
 
 > [!NOTE]
-> Cutout rendering only knows visible and invisible. Partly transparent skin pixels are therefore shown fully or not at all. Fully transparent pixels work as before.
+> Player heads show partly transparent skin pixels fully or not at all. Fully transparent pixels work as before.
 
 <br>
 

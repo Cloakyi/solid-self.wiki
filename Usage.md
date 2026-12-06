@@ -1,8 +1,14 @@
 # <img src="https://cdn.modrinth.com/data/cached_images/d982cde41463b81d29fdff97c71eb20de11fe38a.png" width="32" alt="Pixel lever icon"> Usage
 
-Solid Self works without any setup. This page covers the optional toggle key and the config file.
+Solid Self works without any setup. This page covers the settings, the optional toggle key and the config file.
+
+## Settings
+
+With [Mod Menu](https://modrinth.com/mod/modmenu) installed, open *Mods › Solid Self › Settings*. There you can turn Solid Self and semi-transparent skin pixels on or off and bind the toggle key.
 
 ## Toggle key
+
+Bind it in the settings, or:
 
 1. Open *Options › Controls › Key Binds*.
 2. Scroll down to the **Solid Self** category.
@@ -19,6 +25,7 @@ The on/off state is stored in `config/solidself.properties`:
 
 ```properties
 enabled=true
+keepSemiTransparentPixels=true
 ```
 
 You don't need to edit it by hand. If you do, close the game first, because toggling in game overwrites the file.

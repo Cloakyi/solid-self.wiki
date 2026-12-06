@@ -12,7 +12,7 @@
 
 <br>
 
-Solid Self is a small client-side Fabric mod for Minecraft 26.x. It stops players from turning see-through with [Iris](https://modrinth.com/mod/iris) shaders and makes shader effects like world outlines include them again.
+Solid Self is a small client-side Fabric mod for Minecraft 26.x. It stops players, piglins and NPCs from turning see-through with [Iris](https://modrinth.com/mod/iris) shaders and makes shader effects like world outlines include them again.
 
 ## Pages
 
