@@ -39,6 +39,14 @@ Player heads use the player's skin and are drawn with the translucent render typ
 
 Source: [`PlayerSkinRenderInfoMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/PlayerSkinRenderInfoMixin.java)
 
+## Banner and shield patterns
+
+The patterns on banners and shields use their own render type, `RenderTypes.bannerPattern`. Iris draws it with its program for translucent blocks, after the deferred passes, so a pattern looks lighter than the cloth under it and can glow against a bright sky.
+
+A third mixin wraps the call in `BannerRenderer#submitPatternLayer` that picks the render type. When the pattern's sprite has no soft pixels, it uses `RenderTypes.entityCutout` instead, and Iris draws the pattern together with the cloth. Minecraft marks every sprite as opaque, cut out or soft when it builds the atlas, so the check is a simple lookup and covers resource packs as well. Soft patterns like the gradients keep the vanilla type, because cutout would give them hard edges.
+
+Source: [`BannerPatternMixin.java`](https://github.com/Cloakyi/solid-self/blob/main/src/main/java/dev/cloakiy/solidself/mixin/BannerPatternMixin.java)
+
 ## Semi-transparent skin pixels
 
 Cutout rendering only knows visible and invisible. To keep partly transparent skin pixels, Solid Self checks each skin once when it is downloaded. If it has such pixels, it is split into two masks:

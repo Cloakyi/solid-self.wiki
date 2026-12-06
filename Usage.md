@@ -9,7 +9,7 @@ Open the settings from [Mod Menu](https://modrinth.com/mod/modmenu) (*Mods › S
 | Part | Settings |
 |---|---|
 | Top | **Solid Self**: everything on or off at once, same as the toggle key |
-| Draw as solid | **Players & NPCs**, **Player heads**, **Piglins** and **Semi-transparent pixels**, each on its own |
+| Draw as solid | **Players & NPCs**, **Player heads**, **Piglins**, **Banner patterns** and **Semi-transparent pixels**, each on its own |
 | Controls | A button that opens Minecraft's key binds right at Solid Self |
 
 ## Toggle key
@@ -34,6 +34,7 @@ enabled=true
 players=true
 playerHeads=true
 piglins=true
+banners=true
 keepSemiTransparentPixels=true
 ```
 

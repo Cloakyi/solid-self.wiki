@@ -25,6 +25,7 @@ On Windows use `gradlew.bat build`. The jar is written to `build/libs/solidself-
 |---|---|
 | `src/main/java/dev/cloakiy/solidself/SolidSelf.java` | Entrypoint, toggle key and config file |
 | `src/main/java/dev/cloakiy/solidself/mixin/LivingEntityRendererMixin.java` | Fix for players, piglins and NPCs |
+| `src/main/java/dev/cloakiy/solidself/mixin/BannerPatternMixin.java` | Fix for banner and shield patterns |
 | `src/main/java/dev/cloakiy/solidself/SkinMasks.java` | Splits skins into solid and glass masks |
 | `src/main/java/dev/cloakiy/solidself/SolidSelfScreen.java` | Settings screen |
 | `versions/<target>/gradle.properties` | Minecraft, Fabric API and Mod Menu versions per target |
