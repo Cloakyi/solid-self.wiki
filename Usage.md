@@ -4,15 +4,21 @@ Solid Self works without any setup. This page covers the settings, the optional 
 
 ## Settings
 
-With [Mod Menu](https://modrinth.com/mod/modmenu) installed, open *Mods › Solid Self › Settings*. There you can turn Solid Self and semi-transparent skin pixels on or off and bind the toggle key.
+Open the settings from [Mod Menu](https://modrinth.com/mod/modmenu) (*Mods › Solid Self › Settings*) or with the key **Open Solid Self settings**. The screen has three parts:
+
+| Part | Settings |
+|---|---|
+| Top | **Solid Self**: everything on or off at once, same as the toggle key |
+| Draw as solid | **Players & NPCs**, **Player heads**, **Piglins** and **Semi-transparent pixels**, each on its own |
+| Controls | Both keys, and a button to Minecraft's own key binds |
 
 ## Toggle key
 
-Bind it in the settings, or:
+Both keys are unbound by default. Bind them in the settings, or:
 
 1. Open *Options › Controls › Key Binds*.
 2. Scroll down to the **Solid Self** category.
-3. Bind **Toggle Solid Self** to a key you like.
+3. Bind **Toggle Solid Self** and **Open Solid Self settings** to keys you like.
 
 Pressing the key shows "Solid Self: enabled" or "Solid Self: disabled" above the hotbar. The change applies immediately, without a restart or shader reload.
 
@@ -25,6 +31,9 @@ The on/off state is stored in `config/solidself.properties`:
 
 ```properties
 enabled=true
+players=true
+playerHeads=true
+piglins=true
 keepSemiTransparentPixels=true
 ```
 
