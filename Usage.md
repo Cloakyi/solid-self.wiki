@@ -10,11 +10,11 @@ Open the settings from [Mod Menu](https://modrinth.com/mod/modmenu) (*Mods › S
 |---|---|
 | Top | **Solid Self**: everything on or off at once, same as the toggle key |
 | Draw as solid | **Players & NPCs**, **Player heads**, **Piglins** and **Semi-transparent pixels**, each on its own |
-| Controls | Both keys, and a button to Minecraft's own key binds |
+| Controls | A button that opens Minecraft's key binds right at Solid Self |
 
 ## Toggle key
 
-Both keys are unbound by default. Bind them in the settings, or:
+Both keys are unbound by default. Click **Solid Self Key Binds...** in the settings, or:
 
 1. Open *Options › Controls › Key Binds*.
 2. Scroll down to the **Solid Self** category.
