@@ -6,7 +6,7 @@ Everything you need to get Solid Self running.
 
 | | |
 |---|---|
-| Minecraft | 26.1 to 26.3, one file per version (26.4 follows) |
+| Minecraft | 26.1 to 26.3, one file per version (26.4 follows soon) |
 | Mod loader | [Fabric Loader](https://fabricmc.net/use/) 0.20.0 or newer |
 | Dependency | [Fabric API](https://modrinth.com/mod/fabric-api) |
 | Java | 25, included with the official launcher |

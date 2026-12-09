@@ -27,6 +27,10 @@ Check whether you have the **Invisibility** effect. Vanilla then hides the hand 
 
 Since 1.3.0 partly transparent skin pixels are kept on players. If they still look off, check that *Semi-transparent skin pixels* is on in the settings (Mod Menu). Player heads still show them fully visible or fully invisible. See [How it works](How-it-works#semi-transparent-skin-pixels).
 
+## Black parts of a skin get no outline
+
+This comes from the shader pack, not from Solid Self. The *World Outline* of Complementary Reimagined makes the existing colour brighter at edges, in proportion to the colour itself, and black stays black. Dark colours only get a faint outline. Try the pack's *Dark Outline* option instead, which draws dark edges.
+
 ## Still stuck?
 
 [Bug report](https://github.com/Cloakyi/solid-self/issues/new?template=bug_report.yml) · [Discord](https://discord.gg/suwEMTC9b7) · [support@cloaki.de](mailto:support@cloaki.de)

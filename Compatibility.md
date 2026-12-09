@@ -30,7 +30,9 @@ The underlying problem affects shader packs in general, so Solid Self should hel
 
 | Solid Self | Minecraft |
 |---|---|
-| 1.3.0 | 26.1 to 26.1.2, 26.2, 26.3 (one file each), 26.4 once it is out |
+| 1.4.1 | 26.1 to 26.1.2, 26.2, 26.3 (one file each), 26.4 follows soon |
+| 1.4.0 | 26.1 to 26.1.2, 26.2, 26.3 (one file each) |
+| 1.3.0 | 26.1 to 26.1.2, 26.2, 26.3 (one file each) |
 | 1.2.1 | 26.2, 26.3 |
 | 1.2.0 | 26.2 |
 | 1.1.0 | 26.2 |

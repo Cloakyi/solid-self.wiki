@@ -23,7 +23,7 @@ Solid Self changes how your game draws all players, so you see everyone solid an
 <details>
 <summary><b>Does it cost performance?</b></summary>
 <br>
-It only swaps one render type for another, so there is no extra work for your game.
+Next to nothing. Solid Self only swaps one render type for another. Since 1.4.1 it works the swap out once per skin and remembers it, so in each frame it adds about 2 to 5 nanoseconds per player or piglin, measured in game. Even with 100 players on screen that is a few microseconds per frame, which no FPS counter shows.
 </details>
 
 <details>

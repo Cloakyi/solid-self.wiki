@@ -56,6 +56,12 @@ Cutout rendering only knows visible and invisible. To keep partly transparent sk
 
 The solid mask fills the depth buffer first, so glass pixels behind the body are hidden and nothing shines through solid pixels. Skins without semi-transparent pixels keep the single cutout pass. You can turn this off in the settings.
 
+Skins that change while you play are checked again. On Minecraft 26.1 to 26.3 that also covers mods that load skins their own way instead of through Minecraft's skin download, or that change a skin's pixels directly. A skin with the same pixels as before is not checked twice.
+
+## Remembered render types
+
+Which solid render type replaces which translucent one is worked out once per skin and texture and then remembered, instead of in every frame (since 1.4.1). The memory is cleared whenever a setting changes or a skin gets new masks, so a changed skin is never drawn with an old type.
+
 ## What stays untouched
 
 | | |
